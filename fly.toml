@@ -1,0 +1,14 @@
+# Fly.io config. Run `fly launch` in this folder (it will reuse this file),
+# then `fly deploy`. Free allowance covers shared-cpu-1x @ 256MB.
+# NOTE: 256MB is tight for the engine (Next server + Bitget WS + 29 coins of
+# candles). Before deploying, edit the Dockerfile's NODE_OPTIONS to
+# --max-old-space-size=256, or prefer Render/Koyeb (512MB free).
+app = 'sentrypulse'
+primary_region = 'sjc'
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0

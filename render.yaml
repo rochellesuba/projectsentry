@@ -1,0 +1,13 @@
+# Render Blueprint — connect a GitHub repo containing this folder, Render detects
+# this file and creates the web service automatically (or use the dashboard).
+# Free plan: 512MB RAM, sleeps after 15 min idle (first request after sleep wakes
+# it in ~30s; the engine re-fetches live data on wake).
+services:
+  - type: web
+    name: sentrypulse
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeploy: true
