@@ -147,7 +147,7 @@ export function SentimentStream() {
                 <button
                   key={m.sym}
                   onClick={() => setDetailSymbol(m.sym)}
-                  className={`px-2 py-0.5 rounded-full border text-[11px] font-medium ${color} hover:scale-105 transition-transform cursor-pointer`
+                  className={`px-2 py-0.5 rounded-full border text-[11px] font-medium ${color} hover:scale-105 transition-transform cursor-pointer`}
                   title={`Click to filter feed for $${m.sym}`}
                 >
                   {m.sym} · {m.total}
